@@ -82,6 +82,8 @@ export interface Course {
   icon: LucideIcon;
   /** Show a "Coming Soon" badge and mark the programme as not yet open. */
   comingSoon: boolean;
+  /** Overrides the default "Coming Soon" badge text when set. */
+  badge?: string;
 }
 
 export const courses: Course[] = [
@@ -98,10 +100,11 @@ export const courses: Course[] = [
     comingSoon: true,
   },
   {
-    title: "DANP",
+    title: "DAN&P",
     description: "Diploma in Ayurvedic Nursing & Pharmacy",
     icon: Pill,
-    comingSoon: true,
+    comingSoon: false,
+    badge: "Admission Open Session 2026-27",
   },
   {
     title: "B.Sc Nursing",
